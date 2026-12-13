@@ -1,11 +1,5 @@
-import { ArrowRight, BookOpen, Check } from "lucide-react";
+import { ArrowRight, BookOpen } from "lucide-react";
 import { motion, useReducedMotion } from "motion/react";
-
-const clarityPoints = [
-  "4 minutes · 31 questions across 4 financial pillars",
-  "Measures awareness, daily discipline, protection & income readiness",
-  "Gives you a clear 4-section score and recommended next step",
-];
 
 export default function Hero() {
   const prefersReducedMotion = useReducedMotion();
@@ -85,41 +79,6 @@ export default function Hero() {
             </a>
           </motion.div>
         </motion.div>
-
-        <motion.aside
-          aria-label="Advisory overview"
-          initial={prefersReducedMotion ? { opacity: 1 } : { opacity: 0, y: 16 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: prefersReducedMotion ? 0.12 : 0.7, ease: [0.16, 1, 0.3, 1], delay: prefersReducedMotion ? 0 : 0.14 }}
-          className="deep-panel relative rounded-2xl p-7 text-white shadow-[0_26px_64px_rgba(20,33,51,0.18)] md:p-8"
-        >
-          <h2 className="balance-text mb-4 text-2xl font-medium italic leading-snug text-white md:text-[1.75rem]">
-            &ldquo;Wealth is not just what you earn this year. It is what you structure well enough to pass on.&rdquo;
-          </h2>
-          <p className="mb-6 text-sm leading-relaxed text-white/82">
-            Before committing capital to Lagos residential plots or Ogun agro-assets, see how resilient your cash buffer, monthly discipline, and long-term protection truly are.
-          </p>
-          <p className="mb-6 font-display text-xs font-semibold text-gold-light">
-            Olanrewaju Yinusa · 5 years advising Nigerian &amp; diaspora investors
-          </p>
-          <ul className="space-y-3 border-t border-white/14 pt-5 text-sm text-white/88">
-            {clarityPoints.map((point) => (
-              <li key={point} className="flex items-start gap-2.5">
-                <Check size={16} strokeWidth={2} aria-hidden="true" className="mt-0.5 shrink-0 text-gold-light" />
-                <span>{point}</span>
-              </li>
-            ))}
-          </ul>
-          <div className="mt-6 border-t border-white/14 pt-4">
-            <a
-              href="#quiz"
-              className="focus-ring-dark inline-flex min-h-11 items-center gap-2 text-sm font-semibold text-gold-light hover:text-white"
-            >
-              <span>Start the assessment</span>
-              <ArrowRight size={15} strokeWidth={2} aria-hidden="true" />
-            </a>
-          </div>
-        </motion.aside>
       </div>
     </section>
   );

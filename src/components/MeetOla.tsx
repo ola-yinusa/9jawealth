@@ -52,21 +52,21 @@ export default function MeetOla() {
               </div>
               <span aria-hidden="true" className="font-serif text-lg text-gold-darker">+</span>
               <div className="flex items-baseline gap-2.5">
-                <span className="font-serif text-2xl font-semibold italic text-navy">Nrewaju</span>
+                <span className="font-serif text-2xl font-semibold italic text-navy">Nrewájú</span>
                 <span className="font-display text-xs font-semibold uppercase tracking-[0.14em] text-gold-darker">
-                  Goes forward
+                  Advances
                 </span>
               </div>
             </div>
 
             <p className="mb-5 max-w-2xl text-[17px] leading-relaxed text-ink">
-              My name has always been my purpose: <em className="font-serif text-xl font-semibold text-navy">wealth goes forward</em>, not just for me, but for everyone I walk alongside. Growing up, very few people around me had a clear plan for generational wealth. Helping families build one is the work I care about most.
+              My name has always been my purpose. <em className="font-serif text-xl font-semibold text-navy">Wealth goes forward</em> - not just for me, but for everyone I walk alongside. Born into a culture where generational wealth was rarely spoken of, I chose to make it my life&apos;s work to change that narrative.
             </p>
             <p className="mb-5 max-w-2xl text-[17px] leading-relaxed text-ink">
-              Over the past five years, I have combined practical financial education with verified property ownership, helping clients buy land and agricultural assets that actually fit their cashflow and timeline.
+              9jawealth exists to give Nigerians the financial clarity and investment access they deserve - so that wealth truly will go forward, generation after generation.
             </p>
-            <p className="mb-9 max-w-2xl text-[17px] leading-relaxed text-ink">
-              I created 9jawealth so you can see where your finances stand before committing capital. Start with the assessment to spot the gaps worth closing, then choose the property strategy that moves your wealth forward.
+            <p className="mb-9 max-w-2xl font-serif text-xl font-semibold italic leading-relaxed text-navy">
+              &ldquo;Wealth is not what you have. It is what you pass on.&rdquo;
             </p>
 
             <div className="flex flex-wrap items-center gap-3">

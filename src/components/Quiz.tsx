@@ -544,76 +544,9 @@ export default function Quiz() {
       className="scroll-mt-24 py-14 outline-none focus:outline-none md:py-24"
     >
       <div className="section-shell">
-        <div className="mb-10 max-w-3xl">
-          <h2 className="balance-text mb-3 text-4xl font-medium leading-tight text-navy md:text-5xl">
-            Before you choose a path, know your starting point.
-          </h2>
-          <p className="max-w-2xl text-lg leading-relaxed text-ink">
-            Take the 4-minute financial clarity assessment to measure your savings buffer, habits, protection, and earning direction.
-          </p>
-        </div>
-
-        <div className="grid gap-8 xl:grid-cols-[minmax(16rem,0.4fr)_minmax(0,1fr)]">
-          <aside className="order-last surface-panel rounded-2xl border border-border p-6 md:p-7 xl:order-first">
-            <h3 className="mb-5 text-2xl font-medium text-navy">
-              How the assessment works
-            </h3>
-            <ol className="space-y-5">
-              <li>
-                <p className="font-display text-sm font-semibold text-navy">1. Answer 31 short questions</p>
-                <p className="mt-1.5 text-sm leading-relaxed text-ink">
-                  Covers awareness, daily discipline, future protection, and current income direction.
-                </p>
-              </li>
-              <li>
-                <p className="font-display text-sm font-semibold text-navy">2. See your readiness summary</p>
-                <p className="mt-1.5 text-sm leading-relaxed text-ink">
-                  Get an immediate snapshot across all four sections so you know where strengths and gaps sit.
-                </p>
-              </li>
-              <li>
-                <p className="font-display text-sm font-semibold text-navy">3. Get your full results</p>
-                <p className="mt-1.5 text-sm leading-relaxed text-ink">
-                  View your 4-section breakdown and recommended next step on screen and by email.
-                </p>
-              </li>
-            </ol>
-
-            {answeredCount > 0 && !submissionReference ? (
-              <div className="mt-7 border-t border-border pt-6">
-                {!confirmReset ? (
-                  <button
-                    type="button"
-                    onClick={handleRestartRequest}
-                    className="focus-ring inline-flex min-h-11 w-full items-center justify-center gap-2 rounded-full border border-border-strong px-5 py-2.5 font-display text-xs font-semibold text-navy hover:bg-white"
-                  >
-                    <RotateCcw size={14} strokeWidth={1.75} aria-hidden="true" />
-                    <span>Start over</span>
-                  </button>
-                ) : (
-                  <div className="space-y-2.5" role="group" aria-label="Confirm reset">
-                    <button
-                      type="button"
-                      onClick={performRestart}
-                      className="focus-ring min-h-11 w-full rounded-full bg-navy px-4 py-2.5 font-display text-xs font-semibold text-white hover:bg-navy-soft"
-                    >
-                      Are you sure? Reset answers
-                    </button>
-                    <button
-                      type="button"
-                      onClick={() => setConfirmReset(false)}
-                      className="focus-ring min-h-11 w-full rounded-full border border-border-strong px-4 py-2 font-display text-xs font-semibold text-navy hover:bg-white"
-                    >
-                      Keep my answers
-                    </button>
-                  </div>
-                )}
-              </div>
-            ) : null}
-          </aside>
-
+        <div className="grid gap-8">
           <div
-            className="order-first deep-panel overflow-hidden rounded-2xl shadow-[0_30px_80px_rgba(20,33,51,0.18)] xl:order-last"
+            className="deep-panel overflow-hidden rounded-2xl shadow-[0_30px_80px_rgba(20,33,51,0.18)]"
           >
             <div aria-live="polite" aria-atomic="true" className="sr-only">
               {liveAnnouncement}
@@ -1094,6 +1027,38 @@ export default function Quiz() {
                 )}
             </div>
           </div>
+
+          {answeredCount > 0 && !submissionReference ? (
+            <div className="mx-auto w-full max-w-xs">
+              {!confirmReset ? (
+                <button
+                  type="button"
+                  onClick={handleRestartRequest}
+                  className="focus-ring inline-flex min-h-11 w-full items-center justify-center gap-2 rounded-full border border-border-strong px-5 py-2.5 font-display text-xs font-semibold text-navy hover:bg-white"
+                >
+                  <RotateCcw size={14} strokeWidth={1.75} aria-hidden="true" />
+                  <span>Start over</span>
+                </button>
+              ) : (
+                <div className="space-y-2.5" role="group" aria-label="Confirm reset">
+                  <button
+                    type="button"
+                    onClick={performRestart}
+                    className="focus-ring min-h-11 w-full rounded-full bg-navy px-4 py-2.5 font-display text-xs font-semibold text-white hover:bg-navy-soft"
+                  >
+                    Are you sure? Reset answers
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => setConfirmReset(false)}
+                    className="focus-ring min-h-11 w-full rounded-full border border-border-strong px-4 py-2 font-display text-xs font-semibold text-navy hover:bg-white"
+                  >
+                    Keep my answers
+                  </button>
+                </div>
+              )}
+            </div>
+          ) : null}
         </div>
       </div>
     </section>

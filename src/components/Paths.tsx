@@ -10,7 +10,7 @@ export default function Paths() {
       <div className="section-shell">
         <div className="mb-12 max-w-3xl">
           <h2 className="mb-4 text-4xl font-medium text-navy md:text-5xl">
-            Two Paths Forward
+            Financial Pathways
           </h2>
           <p className="max-w-2xl text-lg leading-relaxed text-ink">
             Once you know where your finances stand, compare our two vetted property investments or read the full Nigerian real estate guide.
@@ -96,7 +96,11 @@ export default function Paths() {
           })}
         </div>
 
-        <div className="surface-panel mt-10 flex flex-col gap-6 rounded-2xl border border-border p-6 md:flex-row md:items-center md:justify-between md:p-8">
+        {/* Hidden on request. To show this block again, delete the style prop below. */}
+        <div
+          style={{ display: "none" }}
+          className="surface-panel mt-10 flex flex-col gap-6 rounded-2xl border border-border p-6 md:flex-row md:items-center md:justify-between md:p-8"
+        >
           <div className="max-w-xl">
             <h3 className="mb-2 text-2xl font-medium text-navy">
               Compare strategies before you commit capital
