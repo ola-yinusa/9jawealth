@@ -6,7 +6,6 @@
 import { Suspense, lazy } from "react";
 import Navbar from "./components/Navbar";
 import Hero from "./components/Hero";
-import Pillars from "./components/Pillars";
 import Quiz from "./components/Quiz";
 import Footer from "./components/Footer";
 import WhatsApp from "./components/WhatsApp";
@@ -37,7 +36,6 @@ export default function App() {
       <Navbar />
       <main id="main" className="relative z-10">
         <Hero />
-        <Pillars />
         <Quiz />
         <Suspense fallback={<SectionFallback />}>
           <MeetOla />
